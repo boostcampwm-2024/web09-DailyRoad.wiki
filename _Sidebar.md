@@ -1,27 +1,101 @@
-# 오늘의 길
+## 오늘의 길
+
+[[🧸 프로젝트 소개|Home]] <br>
+
+## 팀 문화
+
+[[⛺️ 그라운드 룰|그라운드 룰]] <br>
+[[🍞 깃허브 컨벤션|깃허브 컨벤션]] <br>
+
+## 기록 모음
 
 <details>
-<summary>**개요**</summary>
+<summary> <strong> 🌤️ 데일리 스크럼 </strong> </summary>
+<div markdown="1">
 
-- [**소개**](https://github.com/user/repository/wiki/소개)
+[[1일차(10/25)|데일리 스크럼 (10월 25일)]] <br>
+[[2일차(10/28)|데일리 스크럼 (10월 28일)]] <br>
+[[3일차(10/29)|데일리 스크럼 (10월 29일)]] <br>
+[[4일차(10/30)|데일리 스크럼 (10월 30일)]] <br>
+[[5일차(10/31)|데일리 스크럼 (10월 31일)]] <br>
+[[6일차(11/04)|데일리 스크럼 (11월 04일)]] <br>
+[[7일차(11/05)|데일리 스크럼 (11월 05일)]] <br>
+[[8일차(11/06)|데일리 스크럼 (11월 06일)]] <br>
+[[9일차(11/07)|데일리 스크럼 (11월 07일)]] <br>
+[[10일차(11/08)|데일리 스크럼 (11월 08일)]] <br>
+[[11일차(11/09)|데일리 스크럼 (11월 09일)]] <br>
+[[13일차(11/12)|데일리 스크럼 (11월 12일)]] <br>
 
+</div>
+</details>
+<details>
+<summary> <strong> 📑 회의록 </strong> </summary>
+<div markdown="1">
+
+<!-- 여기에 일자별 회의록 링크를 넣어주세요 -->
+
+[[1일차(10/25)|1일차 회의록 (10월 25일)]] <br>
+[[2일차(10/28)|2일차 회의록 (10월 28일)]] <br>
+[[3일차(10/29)|3일차 회의록 (10월 29일)]] <br>
+[[4일차(10/30)|4일차 회의록 (10월 30일)]] <br>
+[[5일차(10/31)|5일차 회의록 (10월 31일)]] <br>
+[[6일차(11/04)|6일차 회의록 (11월 04일)]] <br>
+[[7일차(11/05)|7일차 회의록 (11월 05일)]] <br>
+[[8일차(11/06)|8일차 회의록 (11월 06일)]] <br>
+[[9일차(11/07)|9일차 회의록 (11월 07일)]] <br>
+[[10일차(11/08)|10일차 회의록 (11월 08일)]] <br>
+[[11일차(11/09)|11일차 회의록 (11월 09일)]] <br>
+[[13일차(11/12)|13일차 회의록 (11월 12일)]] <br>
+
+</div>
+</details>
+<details>
+<summary> <strong> 🚸 멘토링 일지 </strong> </summary>
+<div markdown="1">
+
+[[📌 멘토링 일지 템플릿|멘토링 일지 템플릿]] <br>
+
+<!-- 여기에 주차별 멘토링 일지 링크를 넣어주세요 -->
+
+[[1주차 멘토링 일지|1주차 멘토링 일지]] <br>
+[[2주차 멘토링 일지|2주차 멘토링 일지]] <br>
+[[3주차 멘토링 일지|3주차 멘토링 일지]] <br>
+[[4주차 멘토링 일지|4주차 멘토링 일지]] <br>
+[[5주차 멘토링 일지|5주차 멘토링 일지]] <br>
+[[6주차 멘토링 일지|6주차 멘토링 일지]] <br>
+
+</div>
+</details>
+<details>
+<summary> <strong> 🏖️ 그룹 회고 </strong> </summary>
+<div markdown="1">
+
+<!-- 여기에 주차별 회고 링크를 넣어주세요 -->
+
+[[1️⃣ 1주차 회고|1️⃣ 1주차 회고]] <br>
+[[2️⃣ 2주차 회고|2️⃣ 2주차 회고]] <br>
+
+</div>
+</details>
+
+## 개발 문서
+
+<details>
+<summary> <strong> 🚧 개발 일지 </strong> </summary>
+<div markdown="1">
+
+<!-- 여기에 개발 일지 링크를 넣어주세요 -->
+
+</div>
 </details>
 
 <details>
-<summary>**문서**</summary>
+<summary> <strong> 📖 학습 공유 </strong> </summary>
+<div markdown="1">
 
-- [**회의록**](https://github.com/user/repository/wiki/회의록)
-- [**데일리 스크럼**](https://github.com/user/repository/wiki/데일리-스크럼)
-- [**개발 일지**](https://github.com/user/repository/wiki/개발-일지)
-- [**학습 공유**](https://github.com/user/repository/wiki/학습-공유)
-- [**회고록**](https://github.com/user/repository/wiki/회고록)
+<!-- 여기에 위키, 학습정리 링크를 넣어주세요 -->
 
-</details>
+[NCP SSH 설정](https://languid-pluto-1b6.notion.site/NCP-SSH-132d612fb50c80c090cbf6b39fc49198) <br>
 
-<details>
-<summary>**기타 링크**</summary>
-
-- [**팀 노션**](https://notion.so/your-team-page)
-- [**기획/디자인**](https://figma.com/your-design-page)
-
+</div>
 </details>
