@@ -1,11 +1,11 @@
 ## 오늘의 길
 
-[[🧸 프로젝트 소개|Home]] <br>
+### [[🧸 프로젝트 소개|Home]] <br>
 
 ## 팀 문화
 
-[[⛺️ 그라운드 룰|그라운드 룰]] <br>
-[[🍞 깃허브 컨벤션|깃허브 컨벤션]] <br>
+### [[⛺️ 그라운드 룰|그라운드 룰]] <br>
+### [[🍞 깃허브 컨벤션|깃허브 컨벤션]] <br>
 
 ## 기록 모음
 
@@ -80,22 +80,6 @@
 
 ## 개발 문서
 
-<details>
-<summary> <strong> 🚧 개발 일지 </strong> </summary>
-<div markdown="1">
+### [🚧 개발 일지](https://elastic-bread-9ef.notion.site/8956bf0e1df64465901725428bdd77d8)
 
-<!-- 여기에 개발 일지 링크를 넣어주세요 -->
-
-</div>
-</details>
-
-<details>
-<summary> <strong> 📖 학습 공유 </strong> </summary>
-<div markdown="1">
-
-<!-- 여기에 위키, 학습정리 링크를 넣어주세요 -->
-
-[NCP SSH 설정](https://languid-pluto-1b6.notion.site/NCP-SSH-132d612fb50c80c090cbf6b39fc49198) <br>
-
-</div>
-</details>
+### [📖 학습 공유](https://elastic-bread-9ef.notion.site/84a2e788571c4d3ea6f2ef002c02465f)
