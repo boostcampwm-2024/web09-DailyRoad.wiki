@@ -64,8 +64,6 @@ _더 자세히 보려면 제목을 클릭해 주세요!_
 
 ### [React로 래핑되지 않은 JS 라이브러리 사용]()
 
-<img src="#" alt="관련 이미지" style="width:600px; height:auto;">
-
 > JS 라이브러리와 React의 결합 과정에서 높은 자유도로 인해  
 > 마커 관리 주체가 분산되는 문제를 겪었습니다.  
 > 이를 해결하기 위해 코드 작성 규칙을 정립해 마커 관리 체계를 통합하고, 사용성과 안정성을 개선했습니다.
@@ -86,6 +84,8 @@ Nginx를 통해 리버스 프록시와 HTTPS 설정을 완료했습니다.
 <br/>
 
 ### [코스 아이템 순서 저장/수정 방식 개선](https://languid-pluto-1b6.notion.site/143d612fb50c800398f0cfdad29e0914)
+
+<img src="https://github.com/user-attachments/assets/29ad0e10-cb3a-446a-9441-b42f544a0200" alt="관련 이미지" style="width:600px; height:auto;">
 
 >기존의 정수형 저장 + PUT 방식은 데이터가 많아질 수록 성능 저하가 눈에 띄게 일어났습니다.  
 이를 개선하기 위해 네 가지 방식을 다양한 조건에서 테스트해 보았고,    
