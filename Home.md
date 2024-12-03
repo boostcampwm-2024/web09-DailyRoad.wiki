@@ -72,7 +72,7 @@ _더 자세히 보려면 제목을 클릭해 주세요!_
 
 <br/>
 
-### [CI/CD 파이프라인](https://languid-pluto-1b6.notion.site/GitHub-Action-CI-CD-135d612fb50c80b5bcb4f7a6a60d38c1)
+### [CI/CD 파이프라인](https://elastic-bread-9ef.notion.site/CI-CD-1e6156100f5449418388e55f1eb3ab75?pvs=74)
 
 > 저희 팀은 프로젝트 초기 단계에서 CI/CD 파이프라인을 구축했습니다.   
 Github Actions를 이용해 변경 사항을 감지해 린트, 테스트, 빌드 검사를 수행하여 코드 품질과 신뢰도를 유지합니다.  
