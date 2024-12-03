@@ -19,68 +19,15 @@
 </div>
 </details>
 
-<details>
-<summary> <strong> 마커 클러스터링 </strong> </summary>
-<div markdown="1">
+#### [Elasticsearch 를 사용한 검색 기능 개선](#)
+#### [마커 클러스터링](#)
+#### [로그 모니터링 시스템](https://elastic-bread-9ef.notion.site/3dd807f73d0e4aa8982abcd4b4dad8ed)
+#### [테스트](https://chatgpt.com/c/674eb9a7-93b0-8008-8509-bafc4cebea2a#)
+#### [React로 래핑되지 않은 JS 라이브러리 사용](#)
+#### [CI/CD 파이프라인](https://elastic-bread-9ef.notion.site/CI-CD-1e6156100f5449418388e55f1eb3ab75?pvs=74)
+#### [코스 아이템 순서 저장/수정 방식 개선](https://languid-pluto-1b6.notion.site/143d612fb50c800398f0cfdad29e0914)
 
-#### [[1. 도입 계기]]
 
-</div>
-</details>
-
-<details>
-<summary> <strong> 로그 모니터링 시스템 </strong> </summary>
-<div markdown="1">
-
-#### [[1. 도입 계기]]
-
-</div>
-</details>
-
-<details>
-<summary> <strong> 테스트 </strong> </summary>
-<div markdown="1">
-
-#### [[1. 도입 계기]]
-
-</div>
-</details>
-
-<details>
-<summary> <strong> 마커 클러스터링 </strong> </summary>
-<div markdown="1">
-
-#### [[1. 도입 계기]]
-
-</div>
-</details>
-
-<details>
-<summary> <strong> React로 래핑되지 않은 JS라이브러리이용 </strong> </summary>
-<div markdown="1">
-
-#### [[1. 도입 계기]]
-
-</div>
-</details>
-
-<details>
-<summary> <strong> CI/CD 파이프라인 </strong> </summary>
-<div markdown="1">
-
-#### [[1. 도입 계기]]
-
-</div>
-</details>
-
-<details>
-<summary> <strong> 코스 아이템 순서 저장 및 수정 방식 개선 </strong> </summary>
-<div markdown="1">
-
-#### [[1. 도입 계기]]
-
-</div>
-</details>
 
 
 ## 개발 문서
