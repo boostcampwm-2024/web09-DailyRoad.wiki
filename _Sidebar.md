@@ -4,7 +4,7 @@
 
 ## 핵심 경험
 
-<details>
+<details open >
 <summary> <strong> 장소 검색 기능 개선 </strong> </summary>
 <div markdown="1">
 
@@ -19,7 +19,7 @@
 </div>
 </details>
 
-<details>
+<details open>
 <summary> <strong> 테스트 </strong> </summary>
 <div markdown="1">
 
