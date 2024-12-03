@@ -8,13 +8,13 @@
 <summary> <strong> 장소 검색 기능 개선 </strong> </summary>
 <div markdown="1">
 
-##### [[1. 현 상황 및 Elasticsearch 도입 계기]]
-##### [[2. 검색 로직 설계]]
-##### [[3. 싱글 노드에 따른 SFP 대처]]
-##### [[4. RDB와의 동기화]]
-##### [[부록. 장소 index 구성]]
-##### [[부록. Elasticsearch 로컬환경 구성]]
-##### [[부록. Elasticsearch 배포환경 구성]]
+#### [[1. 현 상황 및 Elasticsearch 도입 계기]]
+#### [[2. 검색 로직 설계]]
+#### [[3. 싱글 노드에 따른 SFP 대처]]
+#### [[4. RDB와의 동기화]]
+#### [[부록. 장소 index 구성]]
+#### [[부록. Elasticsearch 로컬환경 구성]]
+#### [[부록. Elasticsearch 배포환경 구성]]
 
 </div>
 </details>
@@ -23,7 +23,7 @@
 <summary> <strong> 마커 클러스터링 </strong> </summary>
 <div markdown="1">
 
-##### [[1. 도입 계기]]
+#### [[1. 도입 계기]]
 
 </div>
 </details>
@@ -32,7 +32,7 @@
 <summary> <strong> 로그 모니터링 시스템 </strong> </summary>
 <div markdown="1">
 
-##### [[1. 도입 계기]]
+#### [[1. 도입 계기]]
 
 </div>
 </details>
@@ -41,7 +41,7 @@
 <summary> <strong> 테스트 </strong> </summary>
 <div markdown="1">
 
-##### [[1. 도입 계기]]
+#### [[1. 도입 계기]]
 
 </div>
 </details>
@@ -50,7 +50,7 @@
 <summary> <strong> 마커 클러스터링 </strong> </summary>
 <div markdown="1">
 
-##### [[1. 도입 계기]]
+#### [[1. 도입 계기]]
 
 </div>
 </details>
@@ -59,7 +59,7 @@
 <summary> <strong> React로 래핑되지 않은 JS라이브러리이용 </strong> </summary>
 <div markdown="1">
 
-##### [[1. 도입 계기]]
+#### [[1. 도입 계기]]
 
 </div>
 </details>
@@ -68,7 +68,7 @@
 <summary> <strong> CI/CD 파이프라인 </strong> </summary>
 <div markdown="1">
 
-##### [[1. 도입 계기]]
+#### [[1. 도입 계기]]
 
 </div>
 </details>
@@ -77,7 +77,7 @@
 <summary> <strong> 코스 아이템 순서 저장 및 수정 방식 개선 </strong> </summary>
 <div markdown="1">
 
-##### [[1. 도입 계기]]
+#### [[1. 도입 계기]]
 
 </div>
 </details>
