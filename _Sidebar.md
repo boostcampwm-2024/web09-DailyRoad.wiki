@@ -9,12 +9,12 @@
 <div markdown="1">
 
 - [[1. 현 상황 및 Elasticsearch 도입 계기]]
-- [[2. 검색 로직 설계**]]
-- [[**3. 싱글 노드에 따른 SFP 대처**]]
-- [[**4. RDB와의 동기화**]]
-- [[**부록. 장소 index 구성**]]
-- [[**부록. Elasticsearch 로컬환경 구성**]]
-- [[**부록. Elasticsearch 배포환경 구성**]]
+- [[2. 검색 로직 설계]]
+- [[3. 싱글 노드에 따른 SFP 대처]]
+- [[4. RDB와의 동기화]]
+- [[부록. 장소 index 구성]]
+- [[부록. Elasticsearch 로컬환경 구성]]
+- [[부록. Elasticsearch 배포환경 구성]]
 
 </div>
 </details>
