@@ -21,7 +21,7 @@ _더 자세히 보려면 제목을 클릭해 주세요!_
 
 ---
 
-### [Elasticsearch 를 사용한 검색 기능 개선]()
+### [Elasticsearch 를 사용한 검색 기능 개선](https://github.com/boostcampwm-2024/web09-DailyRoad/wiki/1.-%ED%98%84-%EC%83%81%ED%99%A9-%EB%B0%8F-Elasticsearch-%EB%8F%84%EC%9E%85-%EA%B3%84%EA%B8%B0)
 
 <img src="https://github.com/user-attachments/assets/25f19308-a8e9-4b7d-a906-649af25ce074" alt="검색 결과 비교" width=800>
 
