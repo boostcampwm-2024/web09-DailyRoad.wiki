@@ -34,7 +34,7 @@ _더 자세히 보려면 제목을 클릭해 주세요!_
 
 ### [마커 클러스터링]()
 
-<img src="#" alt="마커 클러스터링" style="width:600px; height:auto;">
+<img src="https://github.com/user-attachments/assets/421f7ad8-ff69-423a-bde3-3e37e1e32722" alt="마커 클러스터링" style="width:600px; height:auto;">
 
 > 지도 상 수많은 마커를 효과적으로 표현하기 위해 위해 클러스터링을 도입했습니다.  
 > 그 과정에서 마커의 과도한 렌더링과 깜빡임 문제를 만났습니다.  
@@ -44,7 +44,7 @@ _더 자세히 보려면 제목을 클릭해 주세요!_
 
 ### [로그 모니터링 시스템](https://elastic-bread-9ef.notion.site/3dd807f73d0e4aa8982abcd4b4dad8ed)
 
-<img src="https://github.com/user-attachments/assets/42cf3df1-7051-4f5c-a481-b2d598de4572" alt="로그" style="width:600px; height:auto;">
+<img src="https://github.com/user-attachments/assets/a59a29a2-dc12-4891-a18a-95baeaea255e" alt="로그" style="width:600px; height:auto;">
 
 > 로깅 라이브러리로는 Pino, 모니터링 스택으로는 ELK 를 사용했습니다.  
 > Kibana와 Slack을 연동해 실시간 모니터링 시스템을 구축했습니다.  
