@@ -34,7 +34,7 @@ _더 자세히 보려면 제목을 클릭해 주세요!_
 > 그 과정에서 마커의 과도한 렌더링과 깜빡임 문제를 만났습니다.  
 > 이를 해결하기 위해 렌더링 조건을 최적화함으로써 렌더링 빈도를 줄이고, 사용자 경험을 향상시켰습니다.
 
-### [로그 모니터링 시스템](https://elastic-bread-9ef.notion.site/ELK-3dd807f73d0e4aa8982abcd4b4dad8ed?pvs=74)
+### [로그 모니터링 시스템](https://elastic-bread-9ef.notion.site/3dd807f73d0e4aa8982abcd4b4dad8ed)
 
 > 로깅 라이브러리로는 Pino, 모니터링 스택으로는 ELK 를 사용했습니다.  
 > Kibana와 Slack을 연동해 실시간 모니터링 시스템을 구축했습니다.  
