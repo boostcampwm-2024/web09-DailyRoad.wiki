@@ -51,7 +51,7 @@
 - [[3. 로그에 담을 내용]]
 - [[4. 로그 모니터링 시스템이 가져온 편리함]]
 - [[5. 모니터링 개선하기 : 슬랙 알림]]
-- [**로그 모니터링 시스템 원문**](https://elastic-bread-9ef.notion.site/3dd807f73d0e4aa8982abcd4b4dad8ed)
+- [**로그 모니터링 시스템 원문 (제거예정)**](https://elastic-bread-9ef.notion.site/3dd807f73d0e4aa8982abcd4b4dad8ed)
 </div>
 </details>
 
@@ -72,7 +72,7 @@
 - [[2. CD 파이프라인]]
 - [[3. 개선 사항]]
 - [[4. 마주했던 이슈]]
-- [**CI/CD 파이프라인 원문**](https://elastic-bread-9ef.notion.site/CI-CD-1e6156100f5449418388e55f1eb3ab75?pvs=74)
+- [**CI/CD 파이프라인 원문 (제거예정)**](https://elastic-bread-9ef.notion.site/CI-CD-1e6156100f5449418388e55f1eb3ab75?pvs=74)
 </div>
 </details>
 
