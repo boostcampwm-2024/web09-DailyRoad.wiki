@@ -54,7 +54,12 @@ _더 자세히 보려면 제목을 클릭해 주세요!_
 
 ### [CI/CD 파이프라인](https://languid-pluto-1b6.notion.site/GitHub-Action-CI-CD-135d612fb50c80b5bcb4f7a6a60d38c1)
 
->
+> 저희 팀은 프로젝트 초기 단계에서 CI/CD 파이프라인을 구축했습니다.   
+Github Actions를 이용해 변경 사항을 감지해 린트, 테스트, 빌드 검사를 수행하여 코드 품질과 신뢰도를 유지합니다.  
+  
+>Naver Cloud Platform을 이용해 Docker 기반으로 NestJS 백엔드와 React 프론트엔드를 배포하고,  
+Nginx를 통해 리버스 프록시와 HTTPS 설정을 완료했습니다.   
+이러한 자동화로 개발 생산성을 높이고 안정적인 배포 환경을 확보했습니다.  
 
 
 ### [코스 아이템 순서 저장/수정 방식 개선](https://languid-pluto-1b6.notion.site/143d612fb50c800398f0cfdad29e0914)
