@@ -19,9 +19,17 @@
 </div>
 </details>
 
+<details>
+<summary> <strong> 테스트 </strong> </summary>
+<div markdown="1">
+
+- [[1. 테스트 작성 이유]]
+
+</div>
+</details>
+
 - [**마커 클러스터링**](https://elastic-bread-9ef.notion.site/googlemaps-markerclusterer-45fb4525303e418c86cd3d84f4771721?pvs=74)
 - [**로그 모니터링 시스템**](https://elastic-bread-9ef.notion.site/3dd807f73d0e4aa8982abcd4b4dad8ed)
-- [**테스트**](https://elastic-bread-9ef.notion.site/88ba2c0d659c450e968b8fb933335170?pvs=74)
 - [**React로 래핑되지 않은 JS 라이브러리 사용**](https://elastic-bread-9ef.notion.site/Google-Maps-API-f5e948983b024e5ab2acb84101180509?pvs=74)
 - [**CI/CD 파이프라인**](https://elastic-bread-9ef.notion.site/CI-CD-1e6156100f5449418388e55f1eb3ab75?pvs=74)
 - [**코스 아이템 순서 수정 방식 개선**](https://languid-pluto-1b6.notion.site/143d612fb50c800398f0cfdad29e0914)
