@@ -23,7 +23,7 @@ _더 자세히 보려면 제목을 클릭해 주세요!_
 
 ### [Elasticsearch 를 사용한 검색 기능 개선]()
 
-<img src="https://github.com/user-attachments/assets/25f19308-a8e9-4b7d-a906-649af25ce074" alt="검색 결과 비교" style="width:600px; height:auto;">
+<img src="https://github.com/user-attachments/assets/25f19308-a8e9-4b7d-a906-649af25ce074" alt="검색 결과 비교" width=800>
 
 
 > Elasticsearch를 도입해 검색 로직의 가중치를 조정하고 RDB와 동기화를 유지하여 검색 정확도를 개선했습니다.  
@@ -34,7 +34,7 @@ _더 자세히 보려면 제목을 클릭해 주세요!_
 
 ### [마커 클러스터링]()
 
-<img src="https://github.com/user-attachments/assets/421f7ad8-ff69-423a-bde3-3e37e1e32722" alt="마커 클러스터링" style="width:600px; height:auto;">
+<img src="https://github.com/user-attachments/assets/421f7ad8-ff69-423a-bde3-3e37e1e32722" alt="마커 클러스터링" width=800>
 
 > 지도 상 수많은 마커를 효과적으로 표현하기 위해 위해 클러스터링 라이브러리를 도입했습니다.  
 > 그 과정에서 클러스터 마커의 과도한 렌더링과 깜빡임 문제와 비효율적인 렌더링 방식을 찾았습니다.  
@@ -44,7 +44,7 @@ _더 자세히 보려면 제목을 클릭해 주세요!_
 
 ### [로그 모니터링 시스템](https://elastic-bread-9ef.notion.site/3dd807f73d0e4aa8982abcd4b4dad8ed)
 
-<img src="https://github.com/user-attachments/assets/a59a29a2-dc12-4891-a18a-95baeaea255e" alt="로그" style="width:600px; height:auto;">
+<img src="https://github.com/user-attachments/assets/a59a29a2-dc12-4891-a18a-95baeaea255e" alt="로그" width=800>
 
 > 로깅 라이브러리로는 Pino, 모니터링 스택으로는 ELK 를 사용했습니다.  
 > Kibana와 Slack을 연동해 실시간 모니터링 시스템을 구축했습니다.  
@@ -54,7 +54,7 @@ _더 자세히 보려면 제목을 클릭해 주세요!_
 
 ### [테스트]()
 
-<img src="https://github.com/user-attachments/assets/0f797c37-cf5c-4443-86fc-7a79e44e8858" alt="테스트 컨테이너" style="width:600px; height:auto;">
+<img src="https://github.com/user-attachments/assets/0f797c37-cf5c-4443-86fc-7a79e44e8858" alt="테스트 컨테이너" width=800>
 
 > 모킹 없이 실제 환경과 유사한 조건에서 테스트를 수행했습니다.  
 > 컨테이너를 사용해 다양한 환경에서 안정적으로 테스트를 진행했으며,  
@@ -72,7 +72,7 @@ _더 자세히 보려면 제목을 클릭해 주세요!_
 
 ### [CI/CD 파이프라인](https://elastic-bread-9ef.notion.site/CI-CD-1e6156100f5449418388e55f1eb3ab75?pvs=74)
 
-<img src="https://github.com/user-attachments/assets/82f655c2-2aa1-464e-a826-5716f16b8eef" alt="관련 이미지" style="width:600px; height:auto;">
+<img src="https://github.com/user-attachments/assets/82f655c2-2aa1-464e-a826-5716f16b8eef" alt="관련 이미지" width=800>
 
 > 저희 팀은 프로젝트 초기 단계에서 CI/CD 파이프라인을 구축했습니다.   
 Github Actions를 이용해 변경 사항을 감지해 린트, 테스트, 빌드 검사를 수행하여 코드 품질과 신뢰도를 유지합니다.  
@@ -85,7 +85,7 @@ Nginx를 통해 리버스 프록시와 HTTPS 설정을 완료했습니다.
 
 ### [코스 아이템 순서 저장/수정 방식 개선](https://languid-pluto-1b6.notion.site/143d612fb50c800398f0cfdad29e0914)
 
-<img src="https://github.com/user-attachments/assets/29ad0e10-cb3a-446a-9441-b42f544a0200" alt="관련 이미지" style="width:600px; height:auto;">
+<img src="https://github.com/user-attachments/assets/29ad0e10-cb3a-446a-9441-b42f544a0200" alt="관련 이미지" width=800>
 
 >기존의 정수형 저장 + PUT 방식은 데이터가 많아질 수록 성능 저하가 눈에 띄게 일어났습니다.  
 이를 개선하기 위해 네 가지 방식을 다양한 조건에서 테스트해 보았고,    
