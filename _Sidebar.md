@@ -8,8 +8,8 @@
 <summary> <strong> 장소 검색 기능 개선 </strong> </summary>
 <div markdown="1">
 
-- [[**1. 현 상황 및 Elasticsearch 도입 계기**]]
-- [[**2. 검색 로직 설계**]]
+- [[1. 현 상황 및 Elasticsearch 도입 계기]]
+- [[2. 검색 로직 설계**]]
 - [[**3. 싱글 노드에 따른 SFP 대처**]]
 - [[**4. RDB와의 동기화**]]
 - [[**부록. 장소 index 구성**]]
