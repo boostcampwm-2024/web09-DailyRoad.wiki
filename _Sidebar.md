@@ -72,7 +72,6 @@
 - [[2. CD 파이프라인]]
 - [[3. 개선 사항]]
 - [[4. 마주했던 이슈]]
-- [**CI/CD 파이프라인 원문 (제거예정)**](https://elastic-bread-9ef.notion.site/CI-CD-1e6156100f5449418388e55f1eb3ab75?pvs=74)
 </div>
 </details>
 
