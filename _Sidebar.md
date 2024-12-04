@@ -25,7 +25,7 @@
 <div markdown="1">
 
 - [**마커 클러스터링**](https://github.com/boostcampwm-2024/web09-DailyRoad/wiki/%EB%A7%88%EC%BB%A4-%ED%81%B4%EB%9F%AC%EC%8A%A4%ED%84%B0%EB%A7%81)
-- [**커스텀 마커 클러스터 성능 테스트**](https://elastic-bread-9ef.notion.site/808c818dac5c4512a8d4e678708dcab7?pvs=74)
+- [**커스텀 마커 클러스터 성능 테스트**](https://github.com/boostcampwm-2024/web09-DailyRoad/wiki/%EC%BB%A4%EC%8A%A4%ED%85%80-%EB%A7%88%EC%BB%A4-%ED%81%B4%EB%9F%AC%EC%8A%A4%ED%84%B0-%EC%84%B1%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8)
 
 </div>
 </details>
