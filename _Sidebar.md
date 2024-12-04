@@ -59,7 +59,7 @@
 <summary> <strong> React 컴포넌트로 구글 지도 요소 관리하기 </strong> </summary>
 <div markdown="1">
 
-- [**React 컴포넌트로 구글 지도 요소 관리하기**][(https://github.com/boostcampwm-2024/web09-DailyRoad/wiki/%EB%A6%AC%EC%95%A1%ED%8A%B8-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8%EB%A1%9C-%EA%B5%AC%EA%B8%80-%EC%A7%80%EB%8F%84-%EC%9A%94%EC%86%8C-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)]
+- [**React 컴포넌트로 구글 지도 요소 관리하기**](https://github.com/boostcampwm-2024/web09-DailyRoad/wiki/%EB%A6%AC%EC%95%A1%ED%8A%B8-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8%EB%A1%9C-%EA%B5%AC%EA%B8%80-%EC%A7%80%EB%8F%84-%EC%9A%94%EC%86%8C-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)
 
 </div>
 </details>
